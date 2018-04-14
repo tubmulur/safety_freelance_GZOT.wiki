@@ -1,1 +1,1 @@
-Welcome to the safety_freelance_GZOT wiki!
+Модуль следящий за соблюдением ГЗОТ, для портала Radiomaker.Org от команды разработчиков RCe:framework и содействии Игоря Борисовича Неудачина.
